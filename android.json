@@ -1,12 +1,10 @@
 {
-  "surum": "1.2.4",
-  "derleme": 14,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.4/nedra-tv-1.2.4.apk",
-  "sha256": "3ba05f8b2daf44342c43123883ab8779b0f5628c168215a6f950bbb5fb2baccb",
+  "surum": "1.2.5",
+  "derleme": 15,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.5/nedra-tv-1.2.5.apk",
+  "sha256": "92d329369b55dc30fa707043c68c0ea858f0349ed3a6e9b6429c1c326c1593fd",
   "enDusukAndroid": 24,
   "notlar": [
-    "Telefonda giriş ve Yeni hesap ekle ekranları dikey açılır; giriş bitince uygulama yataya döner",
-    "Bazı telefonlarda yazı kutusuna dokununca klavyenin hemen kapanması düzeltildi",
-    "Telefonda film ve dizi afişleri küçüldü: yatayda en az 5 sütun, ekranda en az iki sıra"
+    "Telefonda film ve dizi afişleri 4 sütun × 2 sıra olarak ekranı tam dolduruyor; film adı afişin altındaki şeritte"
   ]
 }
