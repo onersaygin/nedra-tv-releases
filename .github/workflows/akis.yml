@@ -4,6 +4,7 @@ jobs:
   d:
     runs-on: ubuntu-latest
     steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - run: |
           for u in https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8 https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8 https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8; do
             echo "== $u"; timeout 40 ffprobe -v error -show_entries stream=codec_name,width,height -of csv=p=0 "$u" 2>&1 | head -4
