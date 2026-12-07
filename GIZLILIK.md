@@ -19,7 +19,7 @@ Uygulamayı kaldırdığında bu bilgilerin hepsi bilgisayarından silinir. Bir 
 
 ## İnternet bağlantıları
 
-Nedra TV yalnızca **senin eklediğin sağlayıcının sunucularına** bağlanır: kanal, film ve dizi listelerini indirmek ve yayınları oynatmak için. Afişler, sağlayıcının listede verdiği resim adreslerinden indirilir. Bu bağlantılarda sağlayıcının sunucusuna yalnızca senin girdiğin hesap bilgileri gönderilir. Bu sunucuların gizlilik uygulamalarından Nedra TV sorumlu değildir.
+Nedra TV yalnızca **senin eklediğin sağlayıcının sunucularına ve sağlayıcının listede verdiği adreslere** bağlanır: kanal, film ve dizi listelerini indirmek ve yayınları oynatmak için. Afişler de sağlayıcının listede verdiği resim adreslerinden indirilir. Bu bağlantılarda sağlayıcının sunucusuna yalnızca senin girdiğin hesap bilgileri gönderilir. Bu sunucuların gizlilik uygulamalarından Nedra TV sorumlu değildir.
 
 Uygulama güncellemeleri Microsoft Store tarafından yapılır; Nedra TV'nin kendi güncelleme bağlantısı yoktur.
 
