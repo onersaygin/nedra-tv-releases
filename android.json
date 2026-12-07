@@ -1,10 +1,11 @@
 {
-  "surum": "1.2.5",
-  "derleme": 15,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.5/nedra-tv-1.2.5.apk",
-  "sha256": "92d329369b55dc30fa707043c68c0ea858f0349ed3a6e9b6429c1c326c1593fd",
+  "surum": "1.2.6",
+  "derleme": 16,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.6/nedra-tv-1.2.6.apk",
+  "sha256": "a5d38d4119119b22993804d8e0d3976aa918a3f773fe08718bc0062b8356164c",
   "enDusukAndroid": 24,
   "notlar": [
-    "Telefonda film ve dizi afişleri 4 sütun × 2 sıra olarak ekranı tam dolduruyor; film adı afişin altındaki şeritte"
+    "Telefonda kategori listeleri daha sıkı: daha çok kategori ve kanal görünür",
+    "Telefonda ana ekrandaki TV, Film, Dizi kartları küçüldü ve ekranın ortasına alındı"
   ]
 }
