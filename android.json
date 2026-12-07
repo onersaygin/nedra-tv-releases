@@ -1,11 +1,12 @@
 {
-  "surum": "1.2.6",
-  "derleme": 16,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.6/nedra-tv-1.2.6.apk",
-  "sha256": "a5d38d4119119b22993804d8e0d3976aa918a3f773fe08718bc0062b8356164c",
+  "surum": "1.2.7",
+  "derleme": 17,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.7/nedra-tv-1.2.7.apk",
+  "sha256": "fcf348caf0e364ef0a637e334b4aead042f07c58c2bd51908a60a93208c50367",
   "enDusukAndroid": 24,
   "notlar": [
-    "Telefonda kategori listeleri daha sıkı: daha çok kategori ve kanal görünür",
-    "Telefonda ana ekrandaki TV, Film, Dizi kartları küçüldü ve ekranın ortasına alındı"
+    "Google TV: kanal listesinde gezinirken yayın açılmaz; kanal yalnızca OK ile açılır",
+    "Google TV: Film ve Dizi kategorileri OK ile yüklenir, imleç kategoride kalır; sağ tuş içeriğe, sol ya da Geri açık kategoriye götürür",
+    "Google TV: açık kategori ince bir renkli çizgiyle belli olur"
   ]
 }
