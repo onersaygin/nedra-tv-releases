@@ -1,12 +1,10 @@
 {
-  "surum": "1.2.7",
-  "derleme": 17,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.7/nedra-tv-1.2.7.apk",
-  "sha256": "fcf348caf0e364ef0a637e334b4aead042f07c58c2bd51908a60a93208c50367",
+  "surum": "1.2.8",
+  "derleme": 18,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.8/nedra-tv-1.2.8.apk",
+  "sha256": "95cdaa225c326fe3a6f2a0e06f7abac5b98d36d717593348e1867259810f0705",
   "enDusukAndroid": 24,
   "notlar": [
-    "Google TV: kanal listesinde gezinirken yayın açılmaz; kanal yalnızca OK ile açılır",
-    "Google TV: Film ve Dizi kategorileri OK ile yüklenir, imleç kategoride kalır; sağ tuş içeriğe, sol ya da Geri açık kategoriye götürür",
-    "Google TV: açık kategori ince bir renkli çizgiyle belli olur"
+    "Açık temada PIN ve ebeveyn kilidi pencereleri artık açık renkli ve okunaklı"
   ]
 }
