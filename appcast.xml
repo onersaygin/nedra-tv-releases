@@ -4,6 +4,16 @@
     <title>CoreA Stream</title>
     <!-- ogeler -->
     <item>
+      <title>Nedra TV 1.4.5</title>
+      <pubDate>Sat, 12 Dec 2026 18:05:53 -0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:channel>nedra</sparkle:channel>
+      <sparkle:shortVersionString>1.4.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Uygulama artık 8 dilde: Türkçe, English, Deutsch, Français, Italiano, Español, Português ve العربية (Ayarlar → Görünüm → Dil)</li><li>Arapçada ekran sağdan sola düzenlenir</li><li>Film ve dizide videonun sağ alt köşesinde Tam ekran düğmesi</li><li>Ana ekranda Nedra App imzası, yenilenen Hakkında bölümü</li></ul>]]></description>
+      <enclosure url="https://github.com/onersaygin/nedra-tv-releases/releases/download/v1.4.5/Nedra-TV-1.4.5.dmg" sparkle:edSignature="uVkE6Iug/Atjzb92ZoeXlqbO8SmY/ujJdrYF4H2qx+1iDdllckMHpL5CQZGJTijs0J1qGQGOV8mPyj4ngpuIDw==" length="40514087" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Nedra TV 1.4.4</title>
       <pubDate>Tue, 08 Dec 2026 18:49:54 -0000</pubDate>
       <sparkle:version>13</sparkle:version>
