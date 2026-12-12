@@ -1,12 +1,13 @@
 {
-  "surum": "1.2.10",
-  "derleme": 20,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.10/nedra-tv-1.2.10.apk",
-  "sha256": "3f9c6fcf563956f25014b0eaaae66c4867d58cb1f953687edca986980ec9bab0",
+  "surum": "1.2.11",
+  "derleme": 21,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.11/nedra-tv-1.2.11.apk",
+  "sha256": "63c1ac9d89ccb499b59f5c1eafe48b79ab7ddfb2c7dafa1ab6b410e86912e00c",
   "enDusukAndroid": 24,
   "notlar": [
-    "Google TV klavyesi: her dilin gerçek düzeni (Türkçe Q, Almanca QWERTZ, Fransızca AZERTY…), daha küçük boyut; kumandanın Oynat/Duraklat tuşu onaylar",
-    "Ana ekranda tarih ve saat (sağ üstte) ve Nedra App imzası",
-    "Hakkında: yeni iletişim adresi info@nedra.com.tr ve www.nedra.com.tr"
+    "Uygulama artık 8 dilde: Türkçe, English, Deutsch, Français, Italiano, Español, العربية, Português. Dil Ayarlar → Görünüm → Dil'den seçilir.",
+    "Arapça sağdan sola gösterilir; saat, PIN tuşları ve oynatıcı kontrolleri her dilde aynı kalır.",
+    "Telefonla giriş sayfası da seçilen dilde açılır.",
+    "TV klavyesinde Geri tuşu düzeltildi."
   ]
 }
