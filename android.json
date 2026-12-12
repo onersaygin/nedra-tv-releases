@@ -1,10 +1,11 @@
 {
-  "surum": "1.2.8",
-  "derleme": 18,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.8/nedra-tv-1.2.8.apk",
-  "sha256": "95cdaa225c326fe3a6f2a0e06f7abac5b98d36d717593348e1867259810f0705",
+  "surum": "1.2.9",
+  "derleme": 19,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.9/nedra-tv-1.2.9.apk",
+  "sha256": "3aed3b1842c99b005d16132d1bb335da73ec5a23e15a53173c5f87390db54c47",
   "enDusukAndroid": 24,
   "notlar": [
-    "Açık temada PIN ve ebeveyn kilidi pencereleri artık açık renkli ve okunaklı"
+    "Google TV: arama ve giriş kutularında uygulamanın kendi ekran klavyesi; sistem klavyesinin kumandayla çalışmadığı TV'lerde (ör. Arçelik) de yazı yazılabilir",
+    "Klavye 8 dili destekler: dile özgü harfler, Arapça klavye, semboller ve aksanlı harfler"
   ]
 }
