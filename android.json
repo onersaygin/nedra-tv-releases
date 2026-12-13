@@ -1,15 +1,11 @@
 {
-  "surum": "1.2.12",
-  "derleme": 22,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.12/nedra-tv-1.2.12.apk",
-  "sha256": "7c9381b101b89b015cc287ce1c42507c7fb8b5913e16afd85d7c57058dbb0300",
+  "surum": "1.2.13",
+  "derleme": 23,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.13/nedra-tv-1.2.13.apk",
+  "sha256": "fffc47ee08fa8643770dc515cce9bc4930c3119b3997ec071f5dc868932ed19e",
   "enDusukAndroid": 24,
   "notlar": [
-    "Ayarlar yeni düzende: Genel, Hesap, Ebeveyn Kilidi, Güncellemeler, Hakkında",
-    "Açılışta son izlenen kanalla başlama seçeneği",
-    "Saat biçimi seçimi (24 saat / 12 saat)",
-    "Listeyi otomatik güncelle: her açılışta ve uygulama açık kalırsa 24 saatte bir",
-    "Dil artık küçük bir pencereden seçiliyor",
-    "Google TV: filmler ve diziler doğrudan tam ekran açılır, kumandayla kontrol çubuğu ve hızlanan atlama"
+    "Telefon, TV: üstteki kanal adı şeridi kaldırıldı, video daha büyük",
+    "Telefon, TV: \"Tam ekran\" düğmesi bilgi barıyla birlikte görünür ve kaybolur; videoya bir kez dokununca açılır"
   ]
 }
