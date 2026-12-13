@@ -1,13 +1,15 @@
 {
-  "surum": "1.2.11",
-  "derleme": 21,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.11/nedra-tv-1.2.11.apk",
-  "sha256": "63c1ac9d89ccb499b59f5c1eafe48b79ab7ddfb2c7dafa1ab6b410e86912e00c",
+  "surum": "1.2.12",
+  "derleme": 22,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.12/nedra-tv-1.2.12.apk",
+  "sha256": "7c9381b101b89b015cc287ce1c42507c7fb8b5913e16afd85d7c57058dbb0300",
   "enDusukAndroid": 24,
   "notlar": [
-    "Uygulama artık 8 dilde: Türkçe, English, Deutsch, Français, Italiano, Español, العربية, Português. Dil Ayarlar → Görünüm → Dil'den seçilir.",
-    "Arapça sağdan sola gösterilir; saat, PIN tuşları ve oynatıcı kontrolleri her dilde aynı kalır.",
-    "Telefonla giriş sayfası da seçilen dilde açılır.",
-    "TV klavyesinde Geri tuşu düzeltildi."
+    "Ayarlar yeni düzende: Genel, Hesap, Ebeveyn Kilidi, Güncellemeler, Hakkında",
+    "Açılışta son izlenen kanalla başlama seçeneği",
+    "Saat biçimi seçimi (24 saat / 12 saat)",
+    "Listeyi otomatik güncelle: her açılışta ve uygulama açık kalırsa 24 saatte bir",
+    "Dil artık küçük bir pencereden seçiliyor",
+    "Google TV: filmler ve diziler doğrudan tam ekran açılır, kumandayla kontrol çubuğu ve hızlanan atlama"
   ]
 }
