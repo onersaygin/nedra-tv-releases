@@ -1,11 +1,11 @@
 {
-  "surum": "1.2.13",
-  "derleme": 23,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.13/nedra-tv-1.2.13.apk",
-  "sha256": "fffc47ee08fa8643770dc515cce9bc4930c3119b3997ec071f5dc868932ed19e",
+  "surum": "1.2.14",
+  "derleme": 24,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.14/nedra-tv-1.2.14.apk",
+  "sha256": "b83181ca1229518c710776a7761df5b82f7cb7e6119c7349eec9b933cf88bc8e",
   "enDusukAndroid": 24,
   "notlar": [
-    "Telefon, TV: üstteki kanal adı şeridi kaldırıldı, video daha büyük",
-    "Telefon, TV: \"Tam ekran\" düğmesi bilgi barıyla birlikte görünür ve kaybolur; videoya bir kez dokununca açılır"
+    "Dolby (AC-3, E-AC-3) ve DTS ses çözücüsü yenilendi: açık kaynak, LGPL lisanslı FFmpeg. Ses her cihazda eskisi gibi çalışır.",
+    "Ayarlar → Hakkında: yeni \"Açık kaynak lisansları\" satırı."
   ]
 }
